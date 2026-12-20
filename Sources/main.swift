@@ -314,7 +314,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             suspendItem.title = "Resume"
         } else {
             let minutesLeft = max(0, Int(((Double(schedule.workSeconds) - schedule.active) / 60).rounded(.up)))
-            statusItem.button?.title = " \(minutesLeft)"
+            // due but held (typing, call, presenting): show the eye alone, not "0"
+            statusItem.button?.title = minutesLeft > 0 ? " \(minutesLeft)" : ""
             suspendItem.title = "Pause for 1 hour"
         }
         offItem.isHidden = suspended
