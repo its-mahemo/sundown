@@ -9,6 +9,8 @@ At a screen you focus up close for hours. Sundown follows the 20-20-20 rule
 by default: every 20 minutes of screen time, it blurs your screen for 20 seconds and
 asks you to look at something far away. You can pick a different interval from the menu.
 
+<p align="center"><img src="screenshot.png" width="820" alt="Sundown blurs the screen and shows a 20-second break: Give your eyes a break – look far away"></p>
+
 ## What it does
 
 - Counts screen time. Lock your Mac or step away for 5 minutes and the timer starts
